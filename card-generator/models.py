@@ -214,7 +214,7 @@ class Card:
             "colors": self.colors,
             "set_name": self.set_name,
             "art_prompt": self.art_prompt,
-            "image_path": self.image_path,
+            "image_path": self.image_path.replace("\\", "/") if self.image_path else None,
             "collector_number": self.collector_number,
             "description": self.description
         }

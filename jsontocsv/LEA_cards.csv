@@ -1,0 +1,331 @@
+Name,Mana Cost,Converted Mana Cost,Type,Flavor Text,Original Text,Rarity,Set Code,Artist,Color Identity
+Animate Wall,{W},1.0,Enchantment — Aura,,"Target wall can now attack. Target wall's power and toughness are unchanged, even if its power is 0.",rare,LEA,Dan Frazier,W
+Armageddon,{3}{W},4.0,Sorcery,,All lands in play are destroyed.,rare,LEA,Jesper Myrfors,W
+Balance,{1}{W},2.0,Sorcery,,Whichever player has more lands in play must discard enough lands of his or her choice to equalize the number of lands both players have in play. Cards in hand and creatures in play must be equalized the same way. Creatures lost in this manner may not be regenerated.,rare,LEA,Mark Poole,W
+Benalish Hero,{W},1.0,Creature — Human Soldier,"Benalia has a complex caste system that changes with the lunar year. No matter what the season, the only caste that cannot be attained by either heredity or money is that of the hero.",Bands,common,LEA,Douglas Shuler,W
+Black Ward,{W},1.0,Enchantment — Aura,,Target creature gains protection from black.,uncommon,LEA,Dan Frazier,W
+Blaze of Glory,{W},1.0,Instant,,"Target defending creature can and must block all attacking creatures it can legally block. For example, a normal non-flying target defender can and must block all normal non-flying attackers at once, but it cannot block any flying attackers. Controller of target defender may distribute damage among attackers as desired. Play before defense is chosen.",rare,LEA,Richard Thomas,W
+Blessing,{W}{W},2.0,Enchantment — Aura,,{W} Target creature gains +1/+1 until end of turn.,rare,LEA,Julie Baroh,W
+Blue Ward,{W},1.0,Enchantment — Aura,,Target creature gains protection from blue.,uncommon,LEA,Dan Frazier,W
+Castle,{3}{W},4.0,Enchantment,,Your untapped creatures gain +0/+2. Attacking creatures lose this bonus.,uncommon,LEA,Dameon Willich,W
+Circle of Protection: Blue,{1}{W},2.0,Enchantment,,"{1}: Prevents all damage against you from one blue source. If a source does damage to you more than once in a turn, you must pay 1 mana each time to prevent the damage.",common,LEA,Dameon Willich,W
+Circle of Protection: Green,{1}{W},2.0,Enchantment,,"{1}: Prevents all damage against you from one green source. If a source does damage to you more than once in a turn, you must pay 1 mana each time to prevent the damage.",common,LEA,Sandra Everingham,W
+Circle of Protection: Red,{1}{W},2.0,Enchantment,,"{1}: Prevents all damage against you from one red source. If a source does damage to you more than once in a turn, you must pay 1 mana each time to prevent the damage.",common,LEA,Mark Tedin,W
+Circle of Protection: White,{1}{W},2.0,Enchantment,,"{1}: Prevents all damage against you from one white source. If a source does damage to you more than once in a turn, you must pay 1 mana each time to prevent the damage.",common,LEA,Douglas Shuler,W
+Consecrate Land,{W},1.0,Enchantment — Aura,,All enchantments on target land are destroyed. Land cannot be destroyed or further enchanted until Consecrate Land has been destroyed.,uncommon,LEA,Jeff A. Menges,W
+Conversion,{2}{W}{W},4.0,Enchantment,,All mountains are considered plains while Conversion is in play. Pay {W}{W} during upkeep or Conversion is discarded.,uncommon,LEA,Jesper Myrfors,W
+Crusade,{W}{W},2.0,Enchantment,,All white creatures gain +1/+1.,rare,LEA,Mark Poole,W
+Death Ward,{W},1.0,Instant,,Regenerates target creature.,common,LEA,Mark Poole,W
+Disenchant,{1}{W},2.0,Instant,,Target enchantment or artifact must be discarded.,common,LEA,Amy Weber,W
+Farmstead,{W}{W}{W},3.0,Enchantment — Aura,,Target land's controller gains 1 life each upkeep if {W}{W} is spent. Target land still generates mana as usual.,rare,LEA,Mark Poole,W
+Green Ward,{W},1.0,Enchantment — Aura,,Target creature gains protection from green.,uncommon,LEA,Dan Frazier,W
+Guardian Angel,{X}{W},1.0,Instant,,Prevents X damage from being dealt to any one target. Any further damage to the same target this turn can be canceled by spending 1 mana per point of damage to be canceled.,common,LEA,Anson Maddocks,W
+Healing Salve,{W},1.0,Instant,,"Gain 3 life, or prevent up to 3 damage from being dealt to a single target.",common,LEA,Dan Frazier,W
+Holy Armor,{W},1.0,Enchantment — Aura,,Target creature gains +0/+2. {W} Target creature gets extra +0/+1 until end of turn.,common,LEA,Melissa A. Benson,W
+Holy Strength,{W},1.0,Enchantment — Aura,,Target creature gains +1/+2.,common,LEA,Anson Maddocks,W
+Island Sanctuary,{1}{W},2.0,Enchantment,,"You may decline to draw a card from your library during draw phase. In exchange, until start of your next turn the only creatures that can damage you are those that fly or have islandwalk.",rare,LEA,Mark Poole,W
+Karma,{2}{W}{W},4.0,Enchantment,,Karma does 1 damage to player for each swamp player has in play. Damage occurs during player's upkeep. Affects both players.,uncommon,LEA,Richard Thomas,W
+Lance,{W},1.0,Enchantment — Aura,,Target creature gains first strike.,uncommon,LEA,Rob Alexander,W
+Mesa Pegasus,{1}{W},2.0,Creature — Pegasus,"Before a woman marries in the village of Sursi, she must visit the land of the Mesa Pegasus. Legend has it that if the woman is pure of heart and her love is true, a Mesa Pegasus will appear, blessing her family with long life and good fortune.","Flying, bands",common,LEA,Melissa A. Benson,W
+Northern Paladin,{2}{W}{W},4.0,Creature — Human Knight,"""Look to the north; there you will find aid and comfort."" —The Book of Tal",{W}{W} and tap: Destroys a black card in play. Cannot be used to cancel a black spell as it is being cast.,rare,LEA,Douglas Shuler,W
+Pearled Unicorn,{2}{W},3.0,Creature — Unicorn,"""'Do you know, I always thought Unicorns were fabulous monsters, too? I never saw one alive before!' 'Well, now that we have seen each other,' said the Unicorn, 'if you'll believe in me, I'll believe in you.'"" —Lewis Carroll",,common,LEA,Cornelius Brudi,W
+Personal Incarnation,{3}{W}{W}{W},6.0,Creature — Avatar Incarnation,,"Caster can redirect any or all damage done to Personal Incarnation to self instead. The source of the damage is unchanged. If Personal Incarnation is destroyed, caster loses half his or her remaining life points, rounding up the loss.",rare,LEA,Kev Brockschmidt,W
+Purelace,{W},1.0,Instant,,"Changes the color of one card either being played or already in play to white. Cost to cast, tap, maintain, or use a special ability of target card remains entirely unchanged.",rare,LEA,Sandra Everingham,W
+Red Ward,{W},1.0,Enchantment — Aura,,Target creature gains protection from red.,uncommon,LEA,Dan Frazier,W
+Resurrection,{2}{W}{W},4.0,Sorcery,,Take a creature from your graveyard and put it directly into play. You can't tap it until your next turn.,uncommon,LEA,Dan Frazier,W
+Reverse Damage,{1}{W}{W},3.0,Instant,,All damage you have taken from any one source this turn is added to your life total instead of subtracted from it.,rare,LEA,Dameon Willich,W
+Righteousness,{W},1.0,Instant,,Target defending creature gains +7/+7 until end of turn.,rare,LEA,Douglas Shuler,W
+Samite Healer,{1}{W},2.0,Creature — Human Cleric,Healers ultimately acquire the divine gifts of spiritual and physical wholeness. The most devout are also granted the ability to pass physical wholeness on to others.,Tap to prevent 1 damage to any target.,common,LEA,Tom Wänerstrand,W
+Savannah Lions,{W},1.0,Creature — Cat,"The traditional kings of the jungle command a healthy respect in other climates as well. Relying mainly on their stealth and speed, Savannah Lions can take a victim by surprise, even in the endless flat plains of their homeland.",,rare,LEA,Daniel Gelon,W
+Serra Angel,{3}{W}{W},5.0,Creature — Angel,"Born with wings of light and a sword of faith, this heavenly incarnation embodies both fury and purity.","Flying
+Does not tap when attacking.",uncommon,LEA,Douglas Shuler,W
+Swords to Plowshares,{W},1.0,Instant,,Target creature is removed from game entirely; return to owner's deck only when game is over. Creature's controller gains life points equal to creature's power.,uncommon,LEA,Jeff A. Menges,W
+Veteran Bodyguard,{3}{W}{W},5.0,Creature — Human,"Good bodyguards are hard to find, mainly because they don't live long.","Unless Bodyguard is tapped, any damage done to you by unblocked creatures is done instead to Bodyguard. You may not take this damage yourself, though you can prevent it if possible.",rare,LEA,Douglas Shuler,W
+Wall of Swords,{3}{W},4.0,Creature — Wall,"Just as the evil ones approached to slay Justina, she cast a great spell, imbuing her weapons with her own life force. Thus she fulfilled the prophecy: ""In the death of your savior will you find salvation.""",Flying,uncommon,LEA,Mark Tedin,W
+White Knight,{W}{W},2.0,Creature — Human Knight,Out of the blackness and stench of the engulfing swamp emerged a shimmering figure. Only the splattered armor and ichor-stained sword hinted at the unfathomable evil the knight had just laid waste.,"Protection from black, first strike",uncommon,LEA,Daniel Gelon,W
+White Ward,{W},1.0,Enchantment — Aura,,Target creature gains protection from white.,uncommon,LEA,Dan Frazier,W
+Wrath of God,{2}{W}{W},4.0,Sorcery,,All creatures in play are destroyed and cannot regenerate.,rare,LEA,Quinton Hoover,W
+Air Elemental,{3}{U}{U},5.0,Creature — Elemental,"These spirits of the air are winsome and wild, and cannot be truly contained. Only marginally intelligent, they often substitute whimsy for strategy, delighting in mischief and mayhem.",Flying,uncommon,LEA,Richard Thomas,U
+Ancestral Recall,{U},1.0,Instant,,Draw 3 cards or force opponent to draw 3 cards.,rare,LEA,Mark Poole,U
+Animate Artifact,{3}{U},4.0,Enchantment — Aura,,Target artifact is now a creature with both power and toughness equal to its casting cost; target retains all its original abilities as well. This will destroy artifacts with 0 casting cost.,uncommon,LEA,Douglas Shuler,U
+Blue Elemental Blast,{U},1.0,Instant,,Counters a red spell being cast or destroys a red card in play.,common,LEA,Richard Thomas,U
+Braingeyser,{X}{U}{U},2.0,Sorcery,,Draw X cards or force opponent to draw X cards.,rare,LEA,Mark Tedin,U
+Clone,{3}{U},4.0,Creature — Shapeshifter,,"Upon summoning, Clone acquires all normal characteristics, including color, of any one creature in play on either side; any enchantments on original creature are not copied. Clone retains these characteristics even after original creature is destroyed. Clone cannot be played if there are no creatures in play.",uncommon,LEA,Julie Baroh,U
+Control Magic,{2}{U}{U},4.0,Enchantment — Aura,,"You control target creature until enchantment is discarded or game ends. You can't tap target creature this turn, but if it was already tapped it stays tapped until you can untap it. If destroyed, target creature is put in its owner's graveyard.",uncommon,LEA,Dameon Willich,U
+Copy Artifact,{1}{U},2.0,Enchantment,,"Select any artifact in play. This enchantment acts as a duplicate of that artifact; enchantment copy is affected by cards that affect either enchantments or artifacts.
+Enchantment copy remains even if original artifact is destroyed.",rare,LEA,Amy Weber,U
+Counterspell,{U}{U},2.0,Instant,,Counters target spell as it is being cast.,uncommon,LEA,Mark Poole,U
+Creature Bond,{1}{U},2.0,Enchantment — Aura,,"If target creature is destroyed, Creature Bond does an amount of damage equal to creature's toughness to creature's controller.",common,LEA,Anson Maddocks,U
+Drain Power,{U}{U},2.0,Sorcery,,"Tap all opponent's lands, taking all this mana and all mana in opponent's mana pool into your mana pool. You can't tap fewer than all opponent's lands.",rare,LEA,Douglas Shuler,U
+Feedback,{2}{U},3.0,Enchantment — Aura,,Feedback does 1 damage to controller of target enchantment during each upkeep.,uncommon,LEA,Quinton Hoover,U
+Flight,{U},1.0,Enchantment — Aura,,Target creature is now a flying creature.,common,LEA,Anson Maddocks,U
+Invisibility,{U}{U},2.0,Enchantment — Aura,,Target creature can be blocked only by walls.,common,LEA,Anson Maddocks,U
+Jump,{U},1.0,Instant,,Target creature is a flying creature until end of turn.,common,LEA,Mark Poole,U
+Lifetap,{U}{U},2.0,Enchantment,,You gain 1 life each time any forest of opponent's becomes tapped.,uncommon,LEA,Anson Maddocks,U
+Lord of Atlantis,{U}{U},2.0,Creature — Merfolk,"A master of tactics, the Lord of Atlantis makes his people bold in battle merely by arriving to lead them.",All Merfolk in play gain islandwalk and +1/+1 while this card is in play.,rare,LEA,Melissa A. Benson,U
+Magical Hack,{U},1.0,Instant,,"Change the text of any card being played or already in play by replacing one basic land type with another. For example, you can change ""swampwalk"" to ""plainswalk.""",rare,LEA,Julie Baroh,U
+Mahamoti Djinn,{4}{U}{U},6.0,Creature — Djinn,"Of royal blood among the spirits of the air, the Mahamoti Djinn rides on the wings of the winds. As dangerous in the gambling hall as he is in battle, he is a master of trickery and misdirection.",Flying,rare,LEA,Dan Frazier,U
+Mana Short,{2}{U},3.0,Instant,,"All opponent's lands are tapped, and opponent's mana pool is emptied.",rare,LEA,Dameon Willich,U
+Merfolk of the Pearl Trident,{U},1.0,Creature — Merfolk,"Most human scholars believe that Merfolk are the survivors of sunken Atlantis, humans adapted to the water. Merfolk, however, believe that humans sprang forth from Merfolk who adapted themselves in order to explore their last frontier.",,common,LEA,Jeff A. Menges,U
+Phantasmal Forces,{3}{U},4.0,Creature — Illusion,"These beings embody the essence of true heroes long dead. Summoned from the dreamrealms, they rise to meet their enemies.","Flying
+Controller must spend U during upkeep to maintain or Phantasmal Forces are destroyed.",uncommon,LEA,Mark Poole,U
+Phantasmal Terrain,{U}{U},2.0,Enchantment — Aura,,Target land changes to any basic land type of caster's choice. Land type is set when cast and may not be further altered by this enchantment.,common,LEA,Dameon Willich,U
+Phantom Monster,{3}{U},4.0,Creature — Illusion,"""While, like a ghastly rapid river,
+Through the pale door,
+A hideous throng rush out forever,
+And laugh—but smile no more.""
+—Edgar Allan Poe, ""The Haunted Palace""",Flying,uncommon,LEA,Jesper Myrfors,U
+Pirate Ship,{4}{U},5.0,Creature — Human Pirate,,"Tap to do 1 damage to any target. Cannot attack unless opponent has islands in play, though controller may still tap. Pirate Ship is destroyed immediately if at any time controller has no islands in play.",rare,LEA,Tom Wänerstrand,U
+Power Leak,{1}{U},2.0,Enchantment — Aura,,"Target enchantment costs 2 extra mana each turn during upkeep. If target enchantment's controller cannot or will not pay this extra mana, Power Leak does 1 damage to him or her for each unpaid mana.",common,LEA,Drew Tucker,U
+Power Sink,{X}{U},1.0,Instant,,"Target spell is countered unless its caster spends X more mana; caster of target spell can't choose to let it be countered. If caster of target spell doesn't have enough mana, all available mana from lands and mana pool must be paid but target spell will still be countered.",common,LEA,Richard Thomas,U
+Prodigal Sorcerer,{2}{U},3.0,Creature — Human Wizard,Occasionally a member of the Institute of Arcane Study acquires a taste for worldly pleasures. Seldom do they have trouble finding employment.,Tap to do 1 damage to any target.,common,LEA,Douglas Shuler,U
+Psionic Blast,{2}{U},3.0,Instant,,"Psionic Blast does 4 damage to any target, but it does 2 damage to you as well.",uncommon,LEA,Douglas Shuler,U
+Psychic Venom,{1}{U},2.0,Enchantment — Aura,,"Whenever target land is tapped, Psychic Venom does 2 damage to target land's controller.",common,LEA,Brian Snõddy,U
+Sea Serpent,{5}{U},6.0,Creature — Serpent,"Legend has it that Serpents used to be bigger, but how could that be?","Serpent cannot attack unless opponent has islands in play.
+Serpent is destroyed immediately if at any time controller has no islands in play.",common,LEA,Jeff A. Menges,U
+Siren's Call,{U},1.0,Instant,,"All of opponent's creatures that can attack must do so. Any non-wall creatures that cannot attack are destroyed at end of turn. Play only during opponent's turn, before opponent's attack. Creatures summoned this turn are unaffected by Siren's Call.",uncommon,LEA,Anson Maddocks,U
+Sleight of Mind,{U},1.0,Instant,,"Change the text of any card being played or already in play by replacing one color word with another. For example, you can change ""Counters red spells"" to ""Counters black spells."" Cannot change mana symbols.",rare,LEA,Mark Poole,U
+Spell Blast,{X}{U},1.0,Instant,,Target spell is countered; X is cost of target spell.,common,LEA,Brian Snõddy,U
+Stasis,{1}{U},2.0,Enchantment,,Players do not get an untap phase. Pay {U} during your upkeep or Stasis is destroyed.,rare,LEA,Fay Jones,U
+Steal Artifact,{2}{U}{U},4.0,Enchantment — Aura,,"You control target artifact until enchantment is discarded or game ends. If target artifact was tapped when stolen, it stays tapped until you can untap it. If destroyed, target artifact is put in its owner's graveyard.",uncommon,LEA,Amy Weber,U
+Thoughtlace,{U},1.0,Instant,,"Changes the color of one card either being played or already in play to blue. Cost to cast, tap, maintain, or use a special ability of target card remains entirely unchanged.",rare,LEA,Mark Poole,U
+Time Walk,{1}{U},2.0,Sorcery,,Take an extra turn after this one.,rare,LEA,Amy Weber,U
+Timetwister,{2}{U},3.0,Sorcery,,"Set Timetwister aside in a new graveyard pile. Shuffle your hand, library, and graveyard together into a new library and draw a new hand of seven cards, leaving all cards in play where they are; opponent must do the same.",rare,LEA,Mark Tedin,U
+Twiddle,{U},1.0,Instant,,"Caster may tap or untap any one land, creature, or artifact in play.",common,LEA,Rob Alexander,U
+Unsummon,{U},1.0,Instant,,Return creature to owner's hand; enchantments on creature are CARD ed. Unsummon cannot be played during the damage-dealing phase of an attack.,common,LEA,Douglas Shuler,U
+Vesuvan Doppelganger,{3}{U}{U},5.0,Creature — Shapeshifter,,"Upon summoning, Doppelganger acquires all normal characteristics (except color) of any one creature in play on either side; any enchantments on the original creature are not copied. During controller's upkeep, Doppelganger may take on the characteristics of a different creature in play instead. Doppelganger may continue to copy a creature even after that creature leaves play, but if it switches it won't be able to switch back.",rare,LEA,Quinton Hoover,U
+Volcanic Eruption,{X}{U}{U}{U},3.0,Sorcery,,"Destroys X mountains of your choice, and does X damage to each player and each creature in play.",rare,LEA,Douglas Shuler,U
+Wall of Air,{1}{U}{U},3.0,Creature — Wall,"""This 'standing windstorm' can hold us off indefinitely? Ridiculous!"" Saying nothing, she put a pinch of salt on the table. With a bang she clapped her hands, and the salt disappeared, blown away.",Flying,uncommon,LEA,Richard Thomas,U
+Wall of Water,{1}{U}{U},3.0,Creature — Wall,"A deafening roar arose as the fury of an enormous vertical river supplanted our serenity. Eddies turned into whirling geysers, leveling everything in their path.",{U} +1/+0 until end of turn.,uncommon,LEA,Richard Thomas,U
+Water Elemental,{3}{U}{U},5.0,Creature — Elemental,"Unpredictable as the sea itself, Water Elementals shift without warning from tranquility to tempest. Capricious and fickle, they flow restlessly from one shape to another, expressing their moods with their physical forms.",,uncommon,LEA,Jeff A. Menges,U
+Animate Dead,{1}{B},2.0,Enchantment — Aura,,"Any creature in either player's graveyard comes into play on your side with -1 to its original power. If this enchantment is removed, or at end of game, target creature is returned to its owner's graveyard. Target creature may be killed as normal.",uncommon,LEA,Anson Maddocks,B
+Bad Moon,{1}{B},2.0,Enchantment,,All black creatures in play gain +1/+1.,rare,LEA,Jesper Myrfors,B
+Black Knight,{B}{B},2.0,Creature — Human Knight,Battle doesn't need a purpose; the battle is its own purpose. You don't ask why a plague spreads or a field burns. Don't ask why I fight.,"Protection from white, first strike",uncommon,LEA,Jeff A. Menges,B
+Bog Wraith,{3}{B},4.0,Creature — Wraith,'Twas in the bogs of Cannelbrae My mate did meet an early grave 'Twas nothing left for us to save In the peat-filled bogs of Cannelbrae.,Swampwalk,uncommon,LEA,Jeff A. Menges,B
+Contract from Below,{B},1.0,Sorcery,,"Discard your current hand and draw eight new cards, adding the first drawn to your ante. Remove this card from your deck before playing if you are not playing for ante.",rare,LEA,Douglas Shuler,B
+Cursed Land,{2}{B}{B},4.0,Enchantment — Aura,,Cursed Land does 1 damage to target land's controller during each upkeep.,uncommon,LEA,Jesper Myrfors,B
+Dark Ritual,{B},1.0,Instant,,Add 3 black mana to your mana pool.,common,LEA,Sandra Everingham,B
+Darkpact,{B}{B}{B},3.0,Sorcery,,"Without looking at it first, swap top card of your library with either card of the ante; this swap is permanent. You must have a card in your library to cast this spell. Remove this card from your deck before playing if you are not playing for ante.",rare,LEA,Quinton Hoover,B
+Deathgrip,{B}{B},2.0,Enchantment,,"{B}{B} Destroy a green spell as it is being cast. This action may be played as an interrupt, and does not affect green cards already in play.",uncommon,LEA,Anson Maddocks,B
+Deathlace,{B},1.0,Instant,,"Changes the color of one card either being played or already in play to black. Cost to cast, tap, maintain, or use a special ability of target card remains entirely unchanged.",rare,LEA,Sandra Everingham,B
+Demonic Attorney,{1}{B}{B},3.0,Sorcery,,"If opponent doesn't concede the game immediately, each player must ante an additional card from the top of his or her library. Remove this card from your deck before playing if you are not playing for ante.",rare,LEA,Daniel Gelon,B
+Demonic Hordes,{3}{B}{B}{B},6.0,Creature — Demon,"Created to destroy Dominia, Demons can sometimes be bent to a more focused purpose.",Tap to destroy 1 land. Pay {B}{B}{B} during upkeep or the Hordes become tapped and you lose a land of opponent's choice.,rare,LEA,Jesper Myrfors,B
+Demonic Tutor,{1}{B},2.0,Sorcery,,You may search your library for one card and take it into your hand. Reshuffle your library afterwards.,uncommon,LEA,Douglas Shuler,B
+Drain Life,{X}{1}{B},2.0,Sorcery,,"Drain Life does 1 damage to a single target for each B spent in addition to the casting cost. Caster gains 1 life for each damage inflicted. If you drain life from a creature, you cannot gain more life than the creature's toughness.",common,LEA,Douglas Shuler,B
+Drudge Skeletons,{1}{B},2.0,Creature — Skeleton,"Bones scattered around us joined to form misshapen bodies. We struck at them repeatedly—they fell, but soon formed again, with the same mocking look on their faceless skulls.",{B} Regenerates,common,LEA,Sandra Everingham,B
+Evil Presence,{B},1.0,Enchantment — Aura,,Target land is now a swamp.,uncommon,LEA,Sandra Everingham,B
+Fear,{B}{B},2.0,Enchantment — Aura,,Target creature cannot be blocked by any creatures other than artifact creatures and black creatures.,common,LEA,Mark Poole,B
+Frozen Shade,{2}{B},3.0,Creature — Shade,"""There are some qualities—some incorporate things,/ That have a double life, which thus is made/ A type of twin entity which springs/ From matter and light, evinced in solid and shade.""
+—Edgar Allan Poe, ""Silence""",{B} +1/+1,common,LEA,Douglas Shuler,B
+Gloom,{2}{B},3.0,Enchantment,,White spells cost 3 more mana to cast. Circles of Protection cost 3 more mana to use.,uncommon,LEA,Dan Frazier,B
+Howl from Beyond,{X}{B},1.0,Instant,,Target creature gains +X/+0 until end of turn.,common,LEA,Mark Poole,B
+Hypnotic Specter,{1}{B}{B},3.0,Creature — Specter,"""...There was no trace/ Of aught on that illumined face...""
+—Samuel Coleridge, ""Phantom""","Flying
+An opponent damaged by Specter must discard a card at random from his or her hand. Ignore this effect if opponent has no cards left in hand.",uncommon,LEA,Douglas Shuler,B
+Lich,{B}{B}{B}{B},4.0,Enchantment,,"You lose all life. If you gain life later in the game, instead draw one card from your library for each life. For each point of damage you suffer, you must destroy one of your cards in play. Creatures destroyed in this way cannot be regenerated. You lose if this enchantment is destroyed or if you suffer a point of damage without sending a card to the graveyard.",rare,LEA,Daniel Gelon,B
+Lord of the Pit,{4}{B}{B}{B},7.0,Creature — Demon,,"Flying, trample
+You must sacrifice one of your own creatures during upkeep or Lord of the Pit does 7 damage to you. You may still attack with Lord of the Pit even if you failed to sacrifice a creature.",rare,LEA,Mark Tedin,B
+Mind Twist,{X}{B},1.0,Sorcery,,"Opponent must discard X cards at random from hand. If opponent doesn't have enough cards in hand, entire hand is discarded.",rare,LEA,Julie Baroh,B
+Nether Shadow,{B}{B},2.0,Creature — Spirit,,"If Shadow is in graveyard with any combination of cards above it that includes at least three creatures, it can be returned to play during upkeep for its normal casting cost. Shadow can attack on same turn summoned or returned to play.",rare,LEA,Christopher Rush,B
+Nettling Imp,{2}{B},3.0,Creature — Imp,,"Tap to force a particular one of opponent's non-wall creatures to attack. If target creature cannot attack, it is destroyed at end of turn. This tap should be played during opponent's turn, before the attack. May not be used on creatures summoned this turn.",uncommon,LEA,Quinton Hoover,B
+Nightmare,{5}{B},6.0,Creature — Nightmare Horse,"The Nightmare arises from its lair in the swamps. As the poisoned land spreads, so does the Nightmare's rage and terrifying strength.","Flying
+Nightmare's power and toughness both equal the number of swamps its controller has in play.",rare,LEA,Melissa A. Benson,B
+Paralyze,{B},1.0,Enchantment — Aura,,Target creature is not untapped as normal during untap phase unless 4 mana are spent. Tap target creature when Paralyze is cast.,common,LEA,Anson Maddocks,B
+Pestilence,{2}{B}{B},4.0,Enchantment,,{B} Do 1 damage to each creature and to both players. Pestilence must be discarded at end of any turn in which there are no creatures in play at end of turn.,common,LEA,Jesper Myrfors,B
+Plague Rats,{2}{B},3.0,Creature — Rat,"""Should you a Rat to madness tease
+Why ev'n a Rat may plague you...""
+—Samuel Coleridge, ""Recantation""","The Xs below are the number of Plague Rats in play, counting both sides. Thus if there are 2 Plague Rats in play, each has power and toughness 2/2.",common,LEA,Anson Maddocks,B
+Raise Dead,{B},1.0,Sorcery,,Return creature from your graveyard to your hand.,common,LEA,Jeff A. Menges,B
+Royal Assassin,{1}{B}{B},3.0,Creature — Human Assassin,"Trained in the arts of stealth, the royal assassins choose their victims carefully, relying on timing and precision rather than brute force.",Tap to destroy any tapped creature.,rare,LEA,Tom Wänerstrand,B
+Sacrifice,{B},1.0,Instant,,"Destroy one of your creatures without regenerating it, and add to your mana pool a number of black mana equal to black creature's casting cost.",uncommon,LEA,Dan Frazier,B
+Scathe Zombies,{2}{B},3.0,Creature — Zombie,"""They groaned, they stirred, they all uprose,/ Nor spake, nor moved their eyes;/ It had been strange, even in a dream,/ To have seen those dead men rise.""/ —Samuel Coleridge, ""The Rime of the Ancient Mariner""",,common,LEA,Jesper Myrfors,B
+Scavenging Ghoul,{3}{B},4.0,Creature — Zombie,,"At the end of each turn, put one counter on the Ghoul for each other creature that was destroyed without regenerating during the turn. If Ghoul dies, you may use a counter to regenerate it; counters remain until used.",uncommon,LEA,Jeff A. Menges,B
+Sengir Vampire,{3}{B}{B},5.0,Creature — Vampire,,"Flying
+Vampire gets a +1/+1 counter each time a creature dies during a turn in which Vampire damaged it, unless the dead creature is regenerated.",uncommon,LEA,Anson Maddocks,B
+Simulacrum,{1}{B},2.0,Instant,,"All damage done to you so far this turn is instead retroactively applied to one of your creatures in play. If this damage kills the creature it can be regenerated; even if there's more than enough damage to kill the creature, you don't suffer any of it. Further damage this turn is treated normally.",uncommon,LEA,Mark Poole,B
+Sinkhole,{B}{B},2.0,Sorcery,,Destroys any one land.,common,LEA,Sandra Everingham,B
+Terror,{1}{B},2.0,Instant,,Destroys target creature without possibility of regeneration. Does not affect black creatures and artifact creatures.,common,LEA,Ron Spencer,B
+Unholy Strength,{B},1.0,Enchantment — Aura,,Target creature gains +2/+1.,common,LEA,Douglas Shuler,B
+Wall of Bone,{2}{B},3.0,Creature — Skeleton Wall,"The Wall of Bone is said to be an aspect of the Great Wall in Hel, where the bones of all sinners wait for Ragnarok, when Hela will call them forth for the final battle.",{B} Regenerates,uncommon,LEA,Anson Maddocks,B
+Warp Artifact,{B}{B},2.0,Enchantment — Aura,,Warp Artifact does 1 damage to target artifact's controller at start of each turn.,rare,LEA,Amy Weber,B
+Weakness,{B},1.0,Enchantment — Aura,,"Target creature loses -2/-1; if this drops the creature's toughness below 1, it is dead.",common,LEA,Douglas Shuler,B
+Will-o'-the-Wisp,{B},1.0,Creature — Spirit,"""About, about in reel and rout
+The death-fires danced at night;
+The water, like a witch's oils,
+Burnt green, and blue and white.""
+—Samuel Coleridge, ""The Rime of the Ancient Mariner""",Flying; {B} Regenerates,rare,LEA,Jesper Myrfors,B
+Word of Command,{B}{B},2.0,Instant,,You may look at opponent's hand and choose any card opponent can legally play using mana from his or her mana pool or lands. Opponent must play this card immediately; you make all the decisions it calls for. This spell may not be countered after you have looked at opponent's hand.,rare,LEA,Jesper Myrfors,B
+Zombie Master,{1}{B}{B},3.0,Creature — Zombie,"They say the Zombie Master controlled these foul creatures even before his own death, but now that he is one of them, nothing can make them betray him.","All zombies in play gain swampwalk and ""{B} Regenerates"" for as long as this card remains in play.",rare,LEA,Jeff A. Menges,B
+Burrowing,{R},1.0,Enchantment — Aura,,Target creature gains mountainwalk.,uncommon,LEA,Mark Poole,R
+Chaoslace,{R},1.0,Instant,,"Changes the color of one card either being played or already in play to red. Cost to cast, tap, maintain, or use a special ability of target card remains entirely unchanged.",rare,LEA,Dameon Willich,R
+Disintegrate,{X}{R},1.0,Sorcery,,"Disintegrate does X damage to one target. If target dies this turn, it is removed from game entirely and cannot be regenerated. Return target to its owner's deck only when game is over.",common,LEA,Anson Maddocks,R
+Dragon Whelp,{2}{R}{R},4.0,Creature — Dragon,"""O to be a dragon . . . of silkworm size or immense . . .""
+—Marianne Moore, ""O to Be a Dragon""","Flying
+{R} +1/+0 until end of turn; if more than {R}{R}{R} is spent in this way, Dragon Whelp is destroyed at end of turn.",uncommon,LEA,Amy Weber,R
+Dwarven Demolition Team,{2}{R},3.0,Creature — Dwarf,"Foolishly, Najib retreated to his castle at El-Abar; the next morning he was dead. In just one night, the dwarven forces had reduced the mighty walls to mere rubble.",Tap to destroy a wall.,uncommon,LEA,Kev Brockschmidt,R
+Dwarven Warriors,{2}{R},3.0,Creature — Dwarf Warrior,,Tap to make a creature of power no greater than 2 unblockable until end of turn. Other cards may be used to increase target creature's power beyond 2 after defense is chosen.,common,LEA,Douglas Shuler,R
+Earth Elemental,{3}{R}{R},5.0,Creature — Elemental,"Earth Elementals have the eternal strength of stone and the endurance of mountains. Primordially connected to the land they inhabit, they take a long-term view of things, scorning the impetuous haste of short-lived mortal creatures.",,uncommon,LEA,Dan Frazier,R
+Earthbind,{R},1.0,Enchantment — Aura,,"Earthbind does 2 damage to target flying creature, which also loses flying ability.",common,LEA,Quinton Hoover,R
+Earthquake,{X}{R},1.0,Sorcery,,Does X damage to each player and each non-flying creature in play.,rare,LEA,Dan Frazier,R
+False Orders,{R},1.0,Instant,,"You decide whether and how one defending creature blocks, though you can't make a choice the defender couldn't legally make. Play after defender has chosen defense but before damage is dealt.",common,LEA,Anson Maddocks,R
+Fire Elemental,{3}{R}{R},5.0,Creature — Elemental,"Fire Elementals are ruthless infernos, annihilating and consuming their foes in a frenzied holocaust. Crackling and blazing, they sear swift, terrible paths, leaving the land charred and scorched in their wake.",,uncommon,LEA,Melissa A. Benson,R
+Fireball,{X}{R},1.0,Sorcery,,"Fireball does X damage total, divided evenly (round down) among any number of targets. Pay 1 extra mana for each target beyond the first.",common,LEA,Mark Tedin,R
+Firebreathing,{R},1.0,Enchantment — Aura,"""And topples round the dreary west
+A looming bastion fringed with fire.""
+—Alfred, Lord Tennyson, ""In Memoriam""",{R} +1/+0,common,LEA,Dan Frazier,R
+Flashfires,{3}{R},4.0,Sorcery,,All plains in play are destroyed.,uncommon,LEA,Dameon Willich,R
+Fork,{R}{R},2.0,Instant,,Any sorcery or instant spell just cast is doubled. Treat Fork as an exact copy of target spell except that Fork remains red. Copy and original may have different targets.,rare,LEA,Amy Weber,R
+Goblin Balloon Brigade,{R},1.0,Creature — Goblin Warrior,"""From up here we can drop rocks and arrows and more rocks!"" ""Uh, yeah boss, but how do we get down?""",{R} Goblins gain flying ability until end of turn. Controller may not choose to make Goblins fly after they have been blocked.,uncommon,LEA,Andi Rusu,R
+Goblin King,{1}{R}{R},3.0,Creature — Goblin,"To become king of the Goblins, one must assassinate the previous king. Thus, only the most foolish seek positions of leadership.",Goblins in play gain mountainwalk and +1/+1 while this card remains in play.,rare,LEA,Jesper Myrfors,R
+Granite Gargoyle,{2}{R},3.0,Creature — Gargoyle,"""While most overworlders fortunately don't realize this, Gargoyles can be most delicious, providing you have the appropriate tools to carve them.""
+—The Underworld Cookbook, by Asmoranomardicadaistinaculdacar",Flying; {R} +0/+1 until end of turn.,rare,LEA,Christopher Rush,R
+Gray Ogre,{2}{R},3.0,Creature — Ogre,"The Ogre philosopher Gnerdel believed the purpose of life was to live as high on the food chain as possible. She refused to eat vegetarians, and preferred to live entirely on creatures that preyed on sentient beings.",,common,LEA,Dan Frazier,R
+Hill Giant,{3}{R},4.0,Creature — Giant,"Fortunately, Hill Giants have large blind spots in which a human can easily hide. Unfortunately, these blind spots are beneath the bottoms of their feet.",,common,LEA,Dan Frazier,R
+Hurloon Minotaur,{1}{R}{R},3.0,Creature — Minotaur,"The Minotaurs of the Hurloon Mountains are known for their love of battle. They are also known for their hymns to the dead, sung for friend and foe alike. These hymns can last for days, filling the mountain valleys with their low, haunting sounds.",,common,LEA,Anson Maddocks,R
+Ironclaw Orcs,{1}{R},2.0,Creature — Orc,"Generations of genetic weeding have given rise to the deviously cowardly Ironclaw clan. To say that Orcs in general are vicious, depraved, and ignoble does not do justice to the Ironclaw.",Cannot be used to block any creature of power more than 1.,common,LEA,Anson Maddocks,R
+Keldon Warlord,{2}{R}{R},4.0,Creature — Human Barbarian,,"The Xs below are the number of non-wall creatures on your side, including Warlord. Thus if you have 2 other non-wall creatures, Warlord is 3/3. If one of those creatures is killed during the turn, Warlord immediately becomes 2/2.",uncommon,LEA,Kev Brockschmidt,R
+Lightning Bolt,{R},1.0,Instant,,Lightning Bolt does 3 damage to one target.,common,LEA,Christopher Rush,R
+Mana Flare,{2}{R},3.0,Enchantment,,"Whenever either player taps land for mana, each land produces 1 extra mana of the appropriate type.",rare,LEA,Christopher Rush,R
+Manabarbs,{3}{R},4.0,Enchantment,,"Whenever any land is tapped, Manabarbs does 1 damage to the land's controller.",rare,LEA,Christopher Rush,R
+Mons's Goblin Raiders,{R},1.0,Creature — Goblin,"The intricate dynamics of Rundvelt Goblin affairs are often confused with anarchy. The chaos, however, is the chaos of a thundercloud, and direction will sporadically and violently appear. Pashalik Mons and his raiders are the thunderhead that leads in the storm.",,common,LEA,Jeff A. Menges,R
+Orcish Artillery,{1}{R}{R},3.0,Creature — Orc Warrior,"In a rare display of ingenuity, the Orcs invented an incredibly destructive weapon. Most Orcish artillerists are those who dared criticize its effectiveness.","Tap to do 2 damage to any target, but you suffer 3 damage as well.",uncommon,LEA,Anson Maddocks,R
+Orcish Oriflamme,{3}{R},4.0,Enchantment,,"When attacking, all of your attacking creatures gain +1/+0.",uncommon,LEA,Dan Frazier,R
+Power Surge,{R}{R},2.0,Enchantment,,"Before untapping lands at the start of a turn, each player takes 1 damage for each land he or she controls but did not tap during the previous turn.",rare,LEA,Douglas Shuler,R
+Raging River,{R}{R},2.0,Enchantment,,"When you attack, non-flying defending creatures must be divided as opponent wishes between the left and right sides of the River. You then choose on which side of the River to place each attacking creature, and attacking creatures can only be blocked by flying creatures or those on the same side of the River.",rare,LEA,Sandra Everingham,R
+Red Elemental Blast,{R},1.0,Instant,,Counters a blue spell being cast or destroys a blue card in play.,common,LEA,Richard Thomas,R
+Roc of Kher Ridges,{3}{R},4.0,Creature — Bird,"We encountered a valley topped with immense boulders and eerie rock formations. Suddenly one of these boulders toppled from its perch and sprouted gargantuan wings, casting a shadow of darkness and sending us fleeing in terror.",Flying,rare,LEA,Andi Rusu,R
+Rock Hydra,{X}{R}{R},2.0,Creature — Hydra,,"Put X +1/+1 counters (heads) on Hydra. Each point of damage Hydra suffers destroys one head unless R is spent. During upkeep, new heads may be grown for {R}{R}{R} apiece.",rare,LEA,Jeff A. Menges,R
+Sedge Troll,{2}{R},3.0,Creature — Troll,"The stench in the hovel was overpowering; something loathsome was cooking. Occasionally something surfaced in the thick paste, but my host would casually push it down before I could quite make out what it was.",Troll gains +1/+1 if controller has any swamps in play. {B} Regenerates,rare,LEA,Dan Frazier,"B,R"
+Shatter,{1}{R},2.0,Instant,,Shatter destroys target artifact.,common,LEA,Amy Weber,R
+Shivan Dragon,{4}{R}{R},6.0,Creature — Dragon,"While it's true most Dragons are cruel, the Shivan Dragon seems to take particular glee in the misery of others, often tormenting its victims much like a cat plays with a mouse before delivering the final blow.","Flying, {R} +1/+0 until end of turn.",rare,LEA,Melissa A. Benson,R
+Smoke,{R}{R},2.0,Enchantment,,Each player can only untap one creature during his or her untap phase.,rare,LEA,Jesper Myrfors,R
+Stone Giant,{2}{R}{R},4.0,Creature — Giant,"What goes up, must come down.","Tap to make one of your own creatures a flying creature until end of turn. Target creature, which must have toughness less than Stone Giant's power, is destroyed at end of turn.",uncommon,LEA,Dameon Willich,R
+Stone Rain,{2}{R},3.0,Sorcery,,Destroys any one land.,common,LEA,Daniel Gelon,R
+Tunnel,{R},1.0,Instant,,Destroys 1 wall. Target wall cannot be regenerated.,uncommon,LEA,Dan Frazier,R
+Two-Headed Giant of Foriys,{4}{R},5.0,Creature — Giant,"None know if this Giant is the result of aberrant magics, Siamese twins, or a mentalist's schizophrenia.","Trample
+May block two attacking creatures; divide damage between them however controller likes.",rare,LEA,Anson Maddocks,R
+Uthden Troll,{2}{R},3.0,Creature — Troll,"""Oi oi oi, me gotta hurt in 'ere,
+Oi oi oi, me smell a ting is near,
+Gonna bosh 'n gonna nosh 'n da
+hurt'll disappear.""
+—Traditional",{R} Regenerates,uncommon,LEA,Douglas Shuler,R
+Wall of Fire,{1}{R}{R},3.0,Creature — Wall,"Conjured from the bowels of hell, the fiery wall forms an impassable barrier, searing the soul of any creature attempting to pass through its terrible bursts of flame.",{R} +1/+0 until end of turn.,uncommon,LEA,Richard Thomas,R
+Wall of Stone,{1}{R}{R},3.0,Creature — Wall,"The Earth herself lends her strength to these walls of living stone, which possess the stability of ancient mountains. These mighty bulwarks thwart ground-based troops, providing welcome relief for weary warriors who defend the land.",,uncommon,LEA,Dan Frazier,R
+Wheel of Fortune,{2}{R},3.0,Sorcery,,Both players must discard their hands and draw seven new cards.,rare,LEA,Daniel Gelon,R
+Aspect of Wolf,{1}{G},2.0,Enchantment — Aura,,"Target creature's power and toughness are increased by half the number of forests you have in play, rounding down for power and up for toughness.",rare,LEA,Jeff A. Menges,G
+Berserk,{G},1.0,Instant,,"Until end of turn, target creature's current power doubles and it gains trample ability. If it attacks, target creature is destroyed at end of turn. This spell cannot be cast after current turn's attack is completed.",uncommon,LEA,Dan Frazier,G
+Birds of Paradise,{G},1.0,Creature — Bird,,Flying// Tap to add one mana of any color to your mana pool. This tap may be played as an interrupt.,rare,LEA,Mark Poole,G
+Camouflage,{G},1.0,Instant,,"You may rearrange your attacking creatures and place them face down, revealing which is which only after defense is chosen. If this results in impossible blocks, such as non-flying creatures blocking flying creatures, illegal blockers cannot block this turn.",uncommon,LEA,Jesper Myrfors,G
+Channel,{G}{G},2.0,Sorcery,,"Until end of turn, you may add colorless mana to your mana pool for 1 life each. These additions are played with the speed of an interrupt. Life spent this way is not considered damage.",uncommon,LEA,Richard Thomas,G
+Cockatrice,{3}{G}{G},5.0,Creature — Cockatrice,,"Flying
+Any non-wall creature blocking Cockatrice is destroyed, as is any creature blocked by Cockatrice. Creatures destroyed in this way deal their damage before dying.",rare,LEA,Dan Frazier,G
+Craw Wurm,{4}{G}{G},6.0,Creature — Wurm,The most terrifying thing about the Craw Wurm is probably the horrible crashing sound it makes as it speeds through the forest. This noise is so loud it echoes through the trees and seems to come from all directions at once.,,common,LEA,Daniel Gelon,G
+Elvish Archers,{1}{G},2.0,Creature — Elf Archer,"I tell you, there was so many arrows flying about you couldn't hardly see the sun. So I says to young Angus, ""Well, at least now we're fighting in the shade!""",First strike,rare,LEA,Anson Maddocks,G
+Fastbond,{G},1.0,Enchantment,,You may put as many lands into play as you want each turn. Fastbond does 1 damage to you for every land beyond the first that you play in a single turn.,rare,LEA,Mark Poole,G
+Fog,{G},1.0,Instant,,"Creatures attack and block as normal, but none deal any damage. All attacking creatures are still tapped. Play any time before attack damage is dealt.",common,LEA,Jesper Myrfors,G
+Force of Nature,{2}{G}{G}{G}{G},6.0,Creature — Elemental,,"Trample
+You must pay {G}{G}{G}{G} during upkeep or Force of Nature does 8 damage to you. You may still attack with Force of Nature even if you failed to pay the upkeep.",rare,LEA,Douglas Shuler,G
+Fungusaur,{3}{G},4.0,Creature — Fungus Dinosaur,"Rather than sheltering her young, the female Fungusaur often injures her own offspring, thereby ensuring their rapid growth.","Each time Fungusaur is damaged but not destroyed, put a +1/+1 counter on it.",rare,LEA,Daniel Gelon,G
+Gaea's Liege,{3}{G}{G}{G},6.0,Creature — Avatar,,"When defending, Gaea's Liege has power and toughness equal to the number of forests you have in play; when it's attacking, they are equal to the number of forests opponent has in play. Tap to turn any one land into a forest until Gaea's Liege leaves play. Mark changed lands with counters, removing the counters when Gaea's Liege leaves play.",rare,LEA,Dameon Willich,G
+Giant Growth,{G},1.0,Instant,,Target creature gains +3/+3 until end of turn.,common,LEA,Sandra Everingham,G
+Giant Spider,{3}{G},4.0,Creature — Spider,"While it possesses potent venom, the Giant Spider often chooses not to paralyze its victims. Perhaps the creature enjoys the gentle rocking motion caused by its captives' struggles to escape its web.","Does not fly, but can block flying creatures.",common,LEA,Sandra Everingham,G
+Grizzly Bears,{1}{G},2.0,Creature — Bear,"Don't try to outrun one of Dominia's Grizzlies; it'll catch you, knock you down, and eat you. Of course, you could run up a tree. In that case you'll get a nice view before it knocks the tree down and eats you.",,common,LEA,Jeff A. Menges,G
+Hurricane,{X}{G},1.0,Sorcery,,All players and flying creatures suffer X damage.,uncommon,LEA,Dameon Willich,G
+Ice Storm,{2}{G},3.0,Sorcery,,Destroys any one land.,uncommon,LEA,Dan Frazier,G
+Instill Energy,{G},1.0,Enchantment — Aura,,You may untap target creature both during your untap phase and one additional time during your turn. Target creature may attack the turn it comes into play.,uncommon,LEA,Dameon Willich,G
+Ironroot Treefolk,{4}{G},5.0,Creature — Treefolk,"The mating habits of Treefolk, particularly the stalwart Ironroot Treefolk, are truly absurd. Molasses comes to mind. It's amazing the species can survive at all given such protracted periods of mate selection, conjugation, and gestation.",,common,LEA,Jesper Myrfors,G
+Kudzu,{1}{G}{G},3.0,Enchantment — Aura,,"When target land is tapped, it is destroyed. Unless that was the last land in play, Kudzu is not discarded; instead, the player whose land it just destroyed may place it on another land of his or her choice.",rare,LEA,Mark Poole,G
+Ley Druid,{2}{G},3.0,Creature — Human Druid,"After years of training, the Druid becomes one with nature, drawing power from the land and returning it when needed.",Tap Druid to untap a land of your choice. This action can be played as an interrupt.,uncommon,LEA,Sandra Everingham,G
+Lifeforce,{G}{G},2.0,Enchantment,,"{G}{G}: Destroy a black spell as it is being cast. This use may be played as an interrupt, and does not affect black cards already in play.",uncommon,LEA,Dameon Willich,G
+Lifelace,{G},1.0,Instant,,"Changes the color of one card either being played or already in play to green. Cost to cast, tap, maintain, or use a special ability of target card remains entirely unchanged.",rare,LEA,Amy Weber,G
+Living Artifact,{G},1.0,Enchantment — Aura,,"Put a counter on target artifact for each life you lose. During upkeep you may trade one counter for one life, but you can only trade in one counter each turn.",rare,LEA,Anson Maddocks,G
+Living Lands,{3}{G},4.0,Enchantment,,"Treat all forests in play as 1/1 creatures. Now they can be enchanted, killed, and so forth, and they can be tapped either for mana or to attack. The living lands have no color; they are not considered green cards.",rare,LEA,Jesper Myrfors,G
+Llanowar Elves,{G},1.0,Creature — Elf Druid,"Whenever the Llanowar Elves gather the fruits of their forest, they leave one plant of each type untouched, considering that nature's portion.",Tap to add 1 green mana to your mana pool. This tap can be played as an interrupt.,common,LEA,Anson Maddocks,G
+Lure,{1}{G}{G},3.0,Enchantment — Aura,,"All creatures able to block target creature must do so. If a creature has the ability to block more than one creature, Lure does not prevent this. If there is more than one attacking creature with Lure, defender may choose which of them each defending creature blocks.",uncommon,LEA,Anson Maddocks,G
+Natural Selection,{G},1.0,Instant,,Look at top three cards of any player's library. You may opt to rearrange those three cards or shuffle the entire library.,rare,LEA,Mark Poole,G
+Regeneration,{1}{G},2.0,Enchantment — Aura,,{G} Target creature regenerates.,common,LEA,Quinton Hoover,G
+Regrowth,{1}{G},2.0,Sorcery,,Return any card from your graveyard to your hand.,uncommon,LEA,Dameon Willich,G
+Scryb Sprites,{G},1.0,Creature — Faerie,The only sound was the gentle clicking of the Faeries' wings. Then those intruders who were still standing turned and fled. One thing was certain: they didn't think the Scryb were very funny anymore.,Flying,common,LEA,Amy Weber,G
+Shanodin Dryads,{G},1.0,Creature — Nymph Dryad,"Moving without sound, swift figures pass through branches and undergrowth completely unhindered. One with the trees around them, the Dryads of Shanodin Forest are seen only when they wish to be.",Forestwalk,common,LEA,Anson Maddocks,G
+Stream of Life,{X}{G},1.0,Sorcery,,Target player gains X life.,common,LEA,Mark Poole,G
+Thicket Basilisk,{3}{G}{G},5.0,Creature — Basilisk,"Moss-covered statues littered the area, a macabre monument to the Basilisk's power.","Any non-wall creature blocking Basilisk is destroyed, as is any creature blocked by Basilisk. Creatures destroyed this way deal their damage before dying.",uncommon,LEA,Dan Frazier,G
+Timber Wolves,{G},1.0,Creature — Wolf,"Though many think of Wolves as solitary predators, they are actually extremely social animals. During a hunt they often call to each other, which can be quite unsettling for their prey.",Bands,rare,LEA,Melissa A. Benson,G
+Tranquility,{2}{G},3.0,Sorcery,,All enchantments in play must be discarded.,common,LEA,Douglas Shuler,G
+Tsunami,{3}{G},4.0,Sorcery,,All islands in play are destroyed.,uncommon,LEA,Richard Thomas,G
+Verduran Enchantress,{1}{G}{G},3.0,Creature — Human Druid,"Some say magic was first practiced by women, who have always felt strong ties to the land.","While Enchantress is in play, you may immediately draw a card from your library each time you cast an enchantment.",rare,LEA,Kev Brockschmidt,G
+Wall of Brambles,{2}{G},3.0,Creature — Plant Wall,"""What else, when chaos draws all forces inward to shape a single leaf."" —Conrad Aiken",{G} Regenerates,uncommon,LEA,Anson Maddocks,G
+Wall of Ice,{2}{G},3.0,Creature — Wall,"""And through the drifts the snowy cliffs/ Did send a dismal sheen:/ Nor shapes of men nor beasts we ken—/ The ice was all between.""/
+—Samuel Coleridge, ""The Rime of the Ancient Mariner""",,uncommon,LEA,Richard Thomas,G
+Wall of Wood,{G},1.0,Creature — Wall,"Everybody knows that to ward off trouble, you knock on wood. But usually it's better to make a wall out of the wood and let trouble do the knocking.",,common,LEA,Mark Tedin,G
+Wanderlust,{2}{G},3.0,Enchantment — Aura,,Wanderlust does 1 damage to target creature's controller during upkeep.,uncommon,LEA,Cornelius Brudi,G
+War Mammoth,{3}{G},4.0,Creature — Elephant,I didn't think Mammoths could ever hold a candle to a well-trained battle horse. Then one day I turned my back on a drunken soldier. His blow never landed; Mi'cha flung the brute over ten meters.,Trample,common,LEA,Jeff A. Menges,G
+Web,{G},1.0,Enchantment — Aura,,"Target creature gains +0/+2 and can now block flying creatures, though it does not gain the power to fly.",rare,LEA,Rob Alexander,G
+Wild Growth,{G},1.0,Enchantment — Aura,,"When tapped, target land provides 1 green mana in addition to the mana it normally provides.",common,LEA,Mark Poole,G
+Ankh of Mishra,{2},2.0,Artifact,,Ankh does 2 damage to anyone who puts a new land into play.,rare,LEA,Amy Weber,
+Basalt Monolith,{3},3.0,Artifact,,"Tap to add 3 colorless mana to your mana pool. Does not untap as normal during untap phase, but can be untapped at any time for 3 mana. Tapping this artifact can be played as an interrupt.",uncommon,LEA,Jesper Myrfors,
+Black Lotus,{0},0.0,Artifact,,"Adds 3 mana of any single color of your choice to your mana pool, then is discarded. Tapping this artifact can be played as an interrupt.",rare,LEA,Christopher Rush,
+Black Vise,{1},1.0,Artifact,,"If opponent has more than four cards in hand during upkeep, black vise does 1 damage to opponent for each card in excess of four.",uncommon,LEA,Richard Thomas,
+Celestial Prism,{3},3.0,Artifact,,{2}: Provides 1 mana of any color. This use can be played as an interrupt.,uncommon,LEA,Amy Weber,
+Chaos Orb,{2},2.0,Artifact,,"{1}: Flip Chaos Orb onto the playing area from a height of at least one foot. Chaos Orb must turn completely over at least once or it is discarded with no effect. When Chaos Orb lands, any cards in play that it touches are destroyed, as is Chaos Orb.",rare,LEA,Mark Tedin,
+Clockwork Beast,{6},6.0,Artifact Creature — Beast,,"Put seven +1/+0 counters on Beast. After Beast attacks or blocks a creature, discard a counter. During the untap phase, controller may buy back lost counters for 1 mana per counter instead of untapping Beast; this taps Beast if it wasn't tapped already.",rare,LEA,Drew Tucker,
+Conservator,{4},4.0,Artifact,,{3}: Prevent the loss of up to 2 life.,uncommon,LEA,Amy Weber,
+Copper Tablet,{2},2.0,Artifact,,Copper Tablet does 1 damage to each player during his or her upkeep.,uncommon,LEA,Amy Weber,
+Crystal Rod,{1},1.0,Artifact,,{1}: Any blue spell cast by any player gives you 1 life.,uncommon,LEA,Amy Weber,
+Cyclopean Tomb,{4},4.0,Artifact,,"{2}: Turn any one non-swamp land into swamp during upkeep. Mark the changed lands with tokens. If Cyclopean Tomb is destroyed, remove one token of your choice each upkeep, returning that land to its original nature.",rare,LEA,Anson Maddocks,
+Dingus Egg,{4},4.0,Artifact,,"Whenever anyone loses a land, Egg does 2 damage to that player for each land lost.",rare,LEA,Dan Frazier,
+Disrupting Scepter,{3},3.0,Artifact,,{3}: Opponent must discard one card of his or her choice. Can only be used during your turn.,rare,LEA,Dan Frazier,
+Forcefield,{3},3.0,Artifact,,{1}: Lose only 1 life to an unblocked creature.,rare,LEA,Dan Frazier,
+Gauntlet of Might,{4},4.0,Artifact,,All red creatures gain +1/+1 and all mountains provide an extra red mana when tapped.,rare,LEA,Christopher Rush,R
+Glasses of Urza,{1},1.0,Artifact,,You may look at opponent's hand.,uncommon,LEA,Douglas Shuler,
+Helm of Chatzuk,{1},1.0,Artifact,,{1}: You may give one creature the ability to band until end of turn.,rare,LEA,Mark Tedin,
+Howling Mine,{2},2.0,Artifact,,Each player draws one extra card each turn during his or her draw phase.,rare,LEA,Mark Poole,
+Icy Manipulator,{4},4.0,Artifact,,"{1}: You may tap any land, creature, or artifact in play on either side.",uncommon,LEA,Douglas Shuler,
+Illusionary Mask,{2},2.0,Artifact,,"{X} You can summon a creature face down so opponent doesn't know what it is. The X cost can be any amount of mana, even 0; it serves to hide the true casting cost of the creature, which you still have to spend. As soon as a face-down creature receives damage, deals damage, or is tapped, you must turn it face up.",rare,LEA,Amy Weber,
+Iron Star,{1},1.0,Artifact,,{1}: Any red spell cast by any player gives you 1 life.,uncommon,LEA,Dan Frazier,
+Ivory Cup,{1},1.0,Artifact,,{1}: Any white spell cast by any player gives you 1 life.,uncommon,LEA,Anson Maddocks,
+Jade Monolith,{4},4.0,Artifact,,"{1}: You may take damage done to any creature on yourself instead, but you must take all of it. Source of damage is unchanged.",rare,LEA,Anson Maddocks,
+Jade Statue,{4},4.0,Artifact,"""Some of the other guys dared me to touch it, but I knew it weren't no ordinary hunk o' rock.""
+—Norin the Wary",{2}: Jade Statue becomes a creature for the duration of the current attack exchange. Can be a creature only during an attack or defense.,uncommon,LEA,Dan Frazier,
+Jayemdae Tome,{4},4.0,Artifact,,{4}: You may draw one extra card.,rare,LEA,Mark Tedin,
+Juggernaut,{4},4.0,Artifact Creature — Juggernaut,"We had taken refuge in a small cave, thinking the entrance was too narrow for it to follow. To our horror, its gigantic head smashed into the mountainside, ripping itself a new entrance.",Must attack each turn if possible. Can't be blocked by walls.,uncommon,LEA,Dan Frazier,
+Kormus Bell,{4},4.0,Artifact,,"Treat all swamps in play as 1/1 creatures. Now they can be enchanted, killed, and so forth, and they can be tapped either for mana or to attack. Swamps have no color; they are not considered black cards.",rare,LEA,Christopher Rush,
+Library of Leng,{1},1.0,Artifact,,"There is no limit to size of your hand. If a card forces you to discard, you may choose to discard to top of your library rather than to graveyard. If discard is random, you may look at card before deciding where to discard it.",uncommon,LEA,Daniel Gelon,
+Living Wall,{4},4.0,Artifact Creature — Wall,"Some fiendish mage had created a horrifying wall of living flesh, patched together from a jumble of still-recognizable body parts. As we sought to hew our way through it, some unknown power healed the gaping wounds we cut, denying us passage.",Counts as a wall. {1}: Regenerates.,uncommon,LEA,Anson Maddocks,
+Mana Vault,{1},1.0,Artifact,,"Tap to add 3 colorless mana to your mana pool. Mana Vault doesn't untap normally during untap phase; to untap it, you must pay 4 mana. If Mana Vault remains tapped during upkeep it does 1 damage to you. Tapping this artifact can be played as an interrupt.",rare,LEA,Mark Tedin,
+Meekstone,{1},1.0,Artifact,,Any creature with power greater than 2 may not be untapped as normal during the untap phase.,rare,LEA,Quinton Hoover,
+Mox Emerald,{0},0.0,Artifact,,Add 1 green mana to your mana pool. Tapping this artifact can be played as an interrupt.,rare,LEA,Dan Frazier,G
+Mox Jet,{0},0.0,Artifact,,Add 1 black mana to your mana pool. Tapping this artifact can be played as an interrupt.,rare,LEA,Dan Frazier,B
+Mox Pearl,{0},0.0,Artifact,,Add 1 white mana to your mana pool. Tapping this artifact can be played as an interrupt.,rare,LEA,Dan Frazier,W
+Mox Ruby,{0},0.0,Artifact,,Add 1 red mana to your mana pool. Tapping this artifact can be played as an interrupt.,rare,LEA,Dan Frazier,R
+Mox Sapphire,{0},0.0,Artifact,,Add 1 blue mana to your mana pool. Tapping this artifact can be played as an interrupt.,rare,LEA,Dan Frazier,U
+Nevinyrral's Disk,{4},4.0,Artifact,,"{1}: Destroys all creatures, enchantments, and artifacts in play. Disk begins tapped but can be untapped as usual. Disk destroys itself when used.",rare,LEA,Mark Tedin,
+Obsianus Golem,{6},6.0,Artifact Creature — Golem,"""The foot stone is connected to the ankle stone, the ankle stone is connected to the leg stone...""
+—Song of the Artificer",,uncommon,LEA,Jesper Myrfors,
+Rod of Ruin,{4},4.0,Artifact,,{3}: Rod of Ruin does 1 damage to any target.,uncommon,LEA,Christopher Rush,
+Sol Ring,{1},1.0,Artifact,,Add 2 colorless mana to your mana pool. Tapping this artifact can be played as an interrupt.,uncommon,LEA,Mark Tedin,
+Soul Net,{1},1.0,Artifact,,"{1}: You gain 1 life every time a creature is destroyed, unless it is then regenerated.",uncommon,LEA,Dameon Willich,
+Sunglasses of Urza,{3},3.0,Artifact,,White mana in your mana pool can be used as either white or red mana.,rare,LEA,Dan Frazier,
+The Hive,{5},5.0,Artifact,,"{5}: Creates one Giant Wasp, a 1/1 flying creature. Represent Wasps with tokens, making sure to indicate when each Wasp is tapped. Wasps can't attack during the turn created. Treat Wasps like artifact creatures in every way, except that they are removed from the game entirely if they ever leave play. If the Hive is destroyed, the Wasps must still be killed individually.",rare,LEA,Sandra Everingham,
+Throne of Bone,{1},1.0,Artifact,,{1}: Any black spell cast by any player gives you 1 life.,uncommon,LEA,Anson Maddocks,
+Time Vault,{2},2.0,Artifact,,"Tap to gain an additional turn after the current one. Time Vault doesn't untap normally during untap phase; to untap it, you must skip a turn. Time Vault begins tapped.",rare,LEA,Mark Tedin,
+Winter Orb,{2},2.0,Artifact,,Players can untap only one land each during untap phase. Creatures and artifacts are untapped as normal.,rare,LEA,Mark Tedin,
+Wooden Sphere,{1},1.0,Artifact,,{1}: Any green spell cast by any player gives you 1 life.,uncommon,LEA,Mark Tedin,
+Badlands,,0.0,Land — Swamp Mountain,,Counts as both mountains and swamp and is affected by spells that affect either. Tap to add either {R} or {B} to your mana pool.,rare,LEA,Rob Alexander,"B,R"
+Bayou,,0.0,Land — Swamp Forest,,Counts as both swamp and forest and is affected by spells that affect either. Tap to add either {B} or {G} to your mana pool.,rare,LEA,Jesper Myrfors,"B,G"
+Plateau,,0.0,Land — Mountain Plains,,Counts as both mountains and plains and is affected by spells that affect either. Tap to add either {R} or {W} to your mana pool.,rare,LEA,Drew Tucker,"R,W"
+Savannah,,0.0,Land — Forest Plains,,Counts as both plains and forest and is affected by spells that affect either. Tap to add either {W} or {G} to your mana pool.,rare,LEA,Rob Alexander,"G,W"
+Scrubland,,0.0,Land — Plains Swamp,,Counts as both plains and swamp and is affected by spells that affect either. Tap to add either {W} or {B} to your mana pool.,rare,LEA,Jesper Myrfors,"B,W"
+Taiga,,0.0,Land — Mountain Forest,,Counts as both forest and mountains and is affected by spells that affect either. Tap to add either {G} or {R} to your mana pool.,rare,LEA,Rob Alexander,"G,R"
+Tropical Island,,0.0,Land — Forest Island,,Counts as both forest and islands and is affected by spells that affect either. Tap to add either {G} or {U} to your mana pool.,rare,LEA,Jesper Myrfors,"G,U"
+Tundra,,0.0,Land — Plains Island,,Counts as both islands and plains and is affected by spells that affect either. Tap to add either {U} or {W} to your mana pool.,rare,LEA,Jesper Myrfors,"U,W"
+Underground Sea,,0.0,Land — Island Swamp,,Counts as both swamp and islands and is affected by spells that affect either. Tap to add either {B} or {U} to your mana pool.,rare,LEA,Rob Alexander,"B,U"
+Plains,,0.0,Basic Land — Plains,,Tap to add {W} to your mana pool.,common,LEA,Jesper Myrfors,W
+Plains,,0.0,Basic Land — Plains,,Tap to add {W} to your mana pool.,common,LEA,Jesper Myrfors,W
+Island,,0.0,Basic Land — Island,,Tap to add {U} to your mana pool.,common,LEA,Mark Poole,U
+Island,,0.0,Basic Land — Island,,Tap to add {U} to your mana pool.,common,LEA,Mark Poole,U
+Swamp,,0.0,Basic Land — Swamp,,Tap to add {B} to your mana pool.,common,LEA,Dan Frazier,B
+Swamp,,0.0,Basic Land — Swamp,,Tap to add {B} to your mana pool.,common,LEA,Dan Frazier,B
+Mountain,,0.0,Basic Land — Mountain,,Tap to add {R} to your mana pool.,common,LEA,Douglas Shuler,R
+Mountain,,0.0,Basic Land — Mountain,,Tap to add {R} to your mana pool.,common,LEA,Douglas Shuler,R
+Forest,,0.0,Basic Land — Forest,,Tap to add {G} to your mana pool.,common,LEA,Christopher Rush,G
+Forest,,0.0,Basic Land — Forest,,Tap to add {G} to your mana pool.,common,LEA,Christopher Rush,G
